@@ -1,0 +1,177 @@
+/* general */
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+
+body{
+  background-color: #FAFAFA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  margin: 0;
+  padding: 0;
+}
+
+.dark-mode {
+  background-color: #242425;
+}
+
+/* fonts */
+
+.title {
+  margin: 0;
+}
+
+a, p, h1, h2, h3, th, td {
+  font-family: "Newsreader";
+  font-weight: 350;
+  color: #242425;
+}
+
+.dark-mode a, .dark-mode p, .dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode th, .dark-mode td {
+  font-family: "Newsreader";
+  font-weight: 350;
+  color: #FAFAFA;
+}
+
+p.footer {
+  font-size: 1.65vh;
+}
+
+a, p, th, td {
+  font-size: 2vh;
+  text-decoration: none;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.item {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.item:hover {
+  translate: 0px -2.5px;
+  transition: 0.1s;
+}
+
+h1 {
+  font-size: 9.5vh;
+}
+
+h2 {
+  font-size: 4.5vh;
+}
+
+h3 {
+  font-size: 2.75vh;
+}
+
+/* content */
+
+.lnd {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  background-color: #FAFAFA;
+  border: none;
+
+  transition-duration: 0.15s;
+  cursor: pointer;
+}
+
+.dark-mode .lnd {
+  background-color: #242425;
+}
+
+.lnd:hover {
+  scale: 102%;
+}
+
+.light {
+  display: inline-block;
+}
+
+.dark {
+  display: none;
+}
+
+.dark-mode .light {
+  display: none;
+}
+
+.dark-mode .dark {
+  display: inline-block;
+}
+
+.animation {
+  font-size: 4.5vh;
+  transition-duration: 0.15s;
+  cursor: pointer;
+}
+
+.animation:hover {
+  scale: 102%;
+}
+
+.content {  
+  justify-content: center;
+  place-items: center;
+  text-align: center;
+  width: 100%;
+
+  padding-top: 5vh;
+  padding-bottom: 5vh;
+}
+
+details > summary {
+  font-family: "Newsreader";
+  font-weight: 350;
+  width: 100%;
+  color: #242425;
+  list-style: none;
+}
+
+.dark-mode details {
+  color: #FAFAFA;
+}
+
+.dark-mode summary {
+  color: #FAFAFA;
+}
+
+.art {
+  width: 15vw;
+  transition-duration: 0.15s;
+  cursor:pointer;
+
+  border: 1px solid #242425;
+}
+
+.dark-mode .art {
+  border: 1px solid #FAFAFA;
+}
+
+.art:hover {
+  scale: 102%
+}
+
+.footer {
+  position: absolute;
+  text-align: center;
+  box-sizing: border-box;
+  width: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+/* mobile integration */
+
+@media screen and (max-width: 480px) and (min-height: 480px) and (orientation: portrait) {
+  .art {
+    width: 25%;
+  }
+}
